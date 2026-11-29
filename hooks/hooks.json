@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$PLUGIN_ROOT/hooks/scope_check.py\"",
+            "timeout": 5,
+            "statusMessage": "Load turn instructions"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$PLUGIN_ROOT/hooks/scope_check.py\"",
+            "timeout": 5,
+            "statusMessage": "Review completion and scope"
+          }
+        ]
+      }
+    ]
+  }
+}

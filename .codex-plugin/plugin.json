@@ -1,0 +1,7 @@
+{
+  "name": "codex-scope-check",
+  "version": "0.1.0",
+  "description": "Check completion evidence and scope drift before a Codex turn ends.",
+  "license": "MIT",
+  "hooks": "./hooks/hooks.json"
+}
